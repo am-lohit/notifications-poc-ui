@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "944632453430",
+    "project_id": "notifications-poc-ui",
+    "storage_bucket": "notifications-poc-ui.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:944632453430:android:6f39146bbc91b1bb3ffb97",
+        "android_client_info": {
+          "package_name": "com.alohit.notificationspocui"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKsGgHOn2bz7ZCR64d7ap1x90Lahvm8hA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
